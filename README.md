@@ -26,5 +26,8 @@ This project systematizes an international sports membership roster for **XYZ Co
 ---
 
 ## 📸 Dashboard & Workbook Preview
-*(Paste 2–3 screenshots of your `ANALYSIS` and `REPORT` tabs here after uploading!)*
+<img width="1896" height="897" alt="image" src="https://github.com/user-attachments/assets/d71d5c20-0ee1-49a6-84d1-bd65ced70173" />
+<img width="900" height="516" alt="image" src="https://github.com/user-attachments/assets/98292606-fcbb-4895-9b1c-dc33d658d2de" />
+
+
 
